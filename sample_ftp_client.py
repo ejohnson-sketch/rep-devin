@@ -1,6 +1,8 @@
 """
 Sample FTP client using Python's built-in ftplib.
 
+This module demonstrates basic FTP operations.
+
 Features:
 - Connect to an FTP server
 - Login with username/password
