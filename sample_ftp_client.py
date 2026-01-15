@@ -1,3 +1,4 @@
+# Verification test - this comment can be removed
 """
 Sample FTP client using Python's built-in ftplib.
 
