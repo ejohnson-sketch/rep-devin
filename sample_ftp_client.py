@@ -17,6 +17,8 @@ NOTE:
 from ftplib import FTP
 from pathlib import Path
 
+__version__ = "1.0.0"
+
 FTP_HOST = "ftp.example.com"
 FTP_USER = "username"
 FTP_PASS = "password"
